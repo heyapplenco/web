@@ -1,0 +1,133 @@
+:root {
+  --cream: #FBF6EE;
+  --black: #111111;
+  --green: #9ACD5A;
+  --purple: #7A76C2;
+  --grey: #6B6B6B;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--cream);
+  color: var(--black);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 3rem 1.5rem;
+}
+
+.nav {
+  background: var(--cream);
+  border-bottom: 1px solid #eee;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 600;
+}
+
+nav a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: var(--black);
+}
+
+.hero {
+  text-align: center;
+  padding: 6rem 1.5rem;
+}
+
+.hero-sub {
+  color: var(--grey);
+  margin-top: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  border: 1px solid var(--green);
+  color: var(--black);
+}
+
+.btn-primary {
+  background: var(--green);
+  border: none;
+}
+
+.no-pressure {
+  font-size: 0.9rem;
+  color: var(--grey);
+  margin-top: 0.75rem;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section.alt {
+  background: #fff;
+}
+
+.section-intro {
+  color: var(--grey);
+  margin-bottom: 2rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--cream);
+  padding: 1.5rem;
+  border-radius: 6px;
+}
+
+.steps .step {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.steps span {
+  color: var(--purple);
+  font-weight: 600;
+}
+
+.resource a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  color: var(--green);
+  text-decoration: none;
+}
+
+.cta {
+  text-align: center;
+  background: var(--cream);
+  padding: 5rem 1.5rem;
+}
+
+.footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.85rem;
+  color: var(--grey);
+}
